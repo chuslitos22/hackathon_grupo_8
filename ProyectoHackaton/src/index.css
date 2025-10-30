@@ -1,0 +1,80 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Estructura principal */
+html, body, #root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  font-family: 'Poppins', system-ui, Avenir, Helvetica, Arial, sans-serif;
+  scroll-behavior: smooth;
+}
+
+/* Fondo oscuro general (negro + azul) */
+body {
+  background: linear-gradient(180deg, #000814, #001d3d);
+  color: #ffffff;
+}
+
+/* Enlaces */
+a {
+  color: #00b4d8;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: #48cae4;
+}
+
+/* Botones base */
+button {
+  border: none;
+  border-radius: 10px;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  cursor: pointer;
+  background-color: #0077b6;
+  color: #ffffff;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background-color: #00b4d8;
+  transform: scale(1.05);
+}
+
+/* Titulares */
+h1, h2, h3, h4 {
+  font-weight: 700;
+  color: #ffffff;
+}
+
+/* Animación de aparición suave */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in {
+  animation: fadeInUp 0.8s ease forwards;
+}
+
+/* Adaptación para pantallas pequeñas */
+@media (max-width: 768px) {
+  body {
+    font-size: 0.95rem;
+  }
+}

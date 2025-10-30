@@ -1,0 +1,150 @@
+    body {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+    background: radial-gradient(circle at top, #1b1b1b 0%, #0f0f0f 100%);
+    color: #ffffff;
+    text-align: center;
+  }
+
+  nav {
+    background: rgba(255, 255, 255, 0.05);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+  }
+  
+  nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    gap: 2rem;
+  }
+  
+  nav ul li a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+  }
+  
+  nav ul li a:hover {
+    color: #ff9999;
+  }
+
+  .full-section {
+    padding: 3rem 1rem;
+    max-width: 1000px;
+    margin: 0 auto;
+  }
+  
+  .full-section h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    color: #ffffff;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+  
+  .full-section p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    max-width: 800px;
+    margin: 0 auto 2rem auto;
+    color: #e0e0e0;
+  }
+
+  .info-cards-vertical {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+    margin-top: 2rem;
+  }
+
+  .card {
+    width: 90%;
+    max-width: 600px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 15px;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.6);
+    padding: 2rem;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.8);
+  }
+  
+  .card img {
+    width: 100%;
+    max-width: 320px;
+    height: auto;
+    border-radius: 10px;
+    margin-bottom: 1.2rem;
+    object-fit: cover;
+  }
+  
+  .card h3 {
+    color: #ffffff;
+    margin-bottom: 1rem;
+    font-size: 1.4rem;
+    text-transform: uppercase;
+  }
+  
+  .card p {
+    color: #e6e6e6;
+    font-size: 1rem;
+    line-height: 1.5;
+  }
+  
+  .card ul {
+    list-style: disc;
+    padding-left: 1.5rem;
+    text-align: left;
+  }
+  
+  .card ul li {
+    margin-bottom: 0.5rem;
+    color: #f5f5f5;
+    line-height: 1.5;
+  }
+
+  footer {
+    text-align: center;
+    color: #ffffff;
+    padding: 1.5rem 0;
+    margin-top: 2rem;
+    background: rgba(255, 255, 255, 0.05);
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+  }
+
+  @media (max-width: 600px) {
+    .full-section {
+      padding: 2rem 1rem;
+    }
+  
+    .card {
+      padding: 1.5rem;
+    }
+  
+    .card img {
+      max-width: 260px;
+    }
+  
+    .full-section h2 {
+      font-size: 1.6rem;
+    }
+  
+    .full-section p {
+      font-size: 1rem;
+    }
+  }
+  
